@@ -1,1 +1,1 @@
-[Support](https://storming-gates.de/showthread.php?tid=1009907) - Kontakt via discord: risuena
+[Support](https://storming-gates.de/showthread.php?tid=1039570) - Kontakt via discord: risuena
