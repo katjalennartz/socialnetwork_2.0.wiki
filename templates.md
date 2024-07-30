@@ -28,5 +28,5 @@
 ## seit Januar2024:   
 - socialnetwork_misc_userlist
 - socialnetwork_misc_userlist_bit
-## **seit Juli 2024:  
+## seit Juli 2024:  
 - socialnetwork_forumbit_ingame
